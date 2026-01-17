@@ -4,7 +4,7 @@ Project artifacts for a Random Forest experiment, including plots, reports, and 
 
 ## Contents
 - `final_summary_report.txt`: Summary report
-- `main.py`: Entry script (placeholder)
+- `*.ipynb`: Notebooks
 - `*.png`, `*.pdf`: Visualizations
 - `*.csv`, `*.json`, `*.npy`, `*.txt`: Data and results
 
