@@ -1,0 +1,196 @@
+Random Forest Tree Structure Analysis
+Generated: 2026-01-08 08:03:53
+================================================================================
+
+Tree 0 Structure (Max Depth=10):
+================================================================================
+|--- median_income <= 5.09
+|   |--- ocean_proximity_INLAND <= 0.50
+|   |   |--- median_income <= 3.12
+|   |   |   |--- longitude <= -118.30
+|   |   |   |   |--- latitude <= 37.91
+|   |   |   |   |   |--- longitude <= -122.31
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- longitude >  -122.31
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- latitude >  37.91
+|   |   |   |   |   |--- latitude <= 39.39
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- latitude >  39.39
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- longitude >  -118.30
+|   |   |   |   |--- median_income <= 2.21
+|   |   |   |   |   |--- latitude <= 34.05
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- latitude >  34.05
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- median_income >  2.21
+|   |   |   |   |   |--- longitude <= -117.12
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- longitude >  -117.12
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |--- median_income >  3.12
+|   |   |   |--- longitude <= -118.27
+|   |   |   |   |--- latitude <= 37.93
+|   |   |   |   |   |--- longitude <= -122.31
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- longitude >  -122.31
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- latitude >  37.93
+|   |   |   |   |   |--- median_income <= 4.12
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- median_income >  4.12
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- longitude >  -118.27
+|   |   |   |   |--- longitude <= -117.17
+|   |   |   |   |   |--- ocean_proximity_NEAR OCEAN <= 0.50
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- ocean_proximity_NEAR OCEAN >  0.50
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- longitude >  -117.17
+|   |   |   |   |   |--- latitude <= 32.74
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- latitude >  32.74
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |--- ocean_proximity_INLAND >  0.50
+|   |   |--- median_income <= 2.88
+|   |   |   |--- total_bedrooms <= 10.50
+|   |   |   |   |--- households <= 8.50
+|   |   |   |   |   |--- median_income <= 1.38
+|   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |--- median_income >  1.38
+|   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |--- households >  8.50
+|   |   |   |   |   |--- latitude <= 35.75
+|   |   |   |   |   |   |--- value: [500001.00]
+|   |   |   |   |   |--- latitude >  35.75
+|   |   |   |   |   |   |--- value: [450000.00]
+|   |   |   |--- total_bedrooms >  10.50
+|   |   |   |   |--- median_income <= 2.18
+|   |   |   |   |   |--- households <= 52.50
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- households >  52.50
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- median_income >  2.18
+|   |   |   |   |   |--- latitude <= 34.16
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- latitude >  34.16
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |--- median_income >  2.88
+|   |   |   |--- median_income <= 4.07
+|   |   |   |   |--- median_income <= 3.46
+|   |   |   |   |   |--- latitude <= 34.32
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- latitude >  34.32
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- median_income >  3.46
+|   |   |   |   |   |--- longitude <= -117.47
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- longitude >  -117.47
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- median_income >  4.07
+|   |   |   |   |--- median_income <= 4.63
+|   |   |   |   |   |--- longitude <= -120.87
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- longitude >  -120.87
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- median_income >  4.63
+|   |   |   |   |   |--- housing_median_age <= 27.50
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- housing_median_age >  27.50
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|--- median_income >  5.09
+|   |--- median_income <= 6.97
+|   |   |--- ocean_proximity_INLAND <= 0.50
+|   |   |   |--- housing_median_age <= 36.50
+|   |   |   |   |--- median_income <= 5.83
+|   |   |   |   |   |--- longitude <= -117.17
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- longitude >  -117.17
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- median_income >  5.83
+|   |   |   |   |   |--- housing_median_age <= 26.50
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- housing_median_age >  26.50
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- housing_median_age >  36.50
+|   |   |   |   |--- median_income <= 5.77
+|   |   |   |   |   |--- total_bedrooms <= 430.00
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- total_bedrooms >  430.00
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- median_income >  5.77
+|   |   |   |   |   |--- median_income <= 6.10
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- median_income >  6.10
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |--- ocean_proximity_INLAND >  0.50
+|   |   |   |--- housing_median_age <= 32.50
+|   |   |   |   |--- median_income <= 5.69
+|   |   |   |   |   |--- longitude <= -121.34
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- longitude >  -121.34
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- median_income >  5.69
+|   |   |   |   |   |--- longitude <= -115.99
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- longitude >  -115.99
+|   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |--- housing_median_age >  32.50
+|   |   |   |   |--- longitude <= -118.13
+|   |   |   |   |   |--- latitude <= 38.32
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- latitude >  38.32
+|   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |--- longitude >  -118.13
+|   |   |   |   |   |--- longitude <= -117.96
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- longitude >  -117.96
+|   |   |   |   |   |   |--- truncated branch of depth 4
+|   |--- median_income >  6.97
+|   |   |--- median_income <= 7.82
+|   |   |   |--- housing_median_age <= 26.50
+|   |   |   |   |--- ocean_proximity_INLAND <= 0.50
+|   |   |   |   |   |--- longitude <= -122.21
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- longitude >  -122.21
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- ocean_proximity_INLAND >  0.50
+|   |   |   |   |   |--- total_rooms <= 1974.50
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- total_rooms >  1974.50
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- housing_median_age >  26.50
+|   |   |   |   |--- latitude <= 37.84
+|   |   |   |   |   |--- housing_median_age <= 36.50
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- housing_median_age >  36.50
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- latitude >  37.84
+|   |   |   |   |   |--- latitude <= 38.11
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- latitude >  38.11
+|   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |--- median_income >  7.82
+|   |   |   |--- households <= 27.50
+|   |   |   |   |--- median_income <= 10.61
+|   |   |   |   |   |--- housing_median_age <= 37.00
+|   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |--- housing_median_age >  37.00
+|   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- median_income >  10.61
+|   |   |   |   |   |--- households <= 23.50
+|   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |--- households >  23.50
+|   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |--- households >  27.50
+|   |   |   |   |--- housing_median_age <= 28.50
+|   |   |   |   |   |--- median_income <= 9.35
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- median_income >  9.35
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- housing_median_age >  28.50
+|   |   |   |   |   |--- latitude <= 38.26
+|   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- latitude >  38.26
+|   |   |   |   |   |   |--- truncated branch of depth 3

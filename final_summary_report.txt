@@ -1,0 +1,34 @@
+
+FINAL SUMMARY REPORT
+
+
+BEST PERFORMING MODEL
+====================
+Method: RF Proximity
+Optimal K: 11
+Test RMSE: $53,689.49
+Test MAPE: 0.1754
+
+ALL RESULTS
+===========
+
+Euclidean:
+  K: 49
+  Test RMSE: $96,469.75
+  Test MAPE: 0.5099
+
+Gower:
+  K: 11
+  Test RMSE: $60,363.22
+  Test MAPE: 0.2113
+
+RF Proximity:
+  K: 11
+  Test RMSE: $53,689.49
+  Test MAPE: 0.1754
+
+RANDOM FOREST BASELINE
+  Train RMSE: $43,737.81
+  Test RMSE: $54,720.05
+  Train MAPE: 0.1736
+  Test MAPE: 0.2020

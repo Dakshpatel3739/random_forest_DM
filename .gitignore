@@ -1,0 +1,8 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local editor settings
+.idea/
+.vscode/
